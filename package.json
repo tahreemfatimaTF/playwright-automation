@@ -1,13 +1,20 @@
 {
   "name": "project2",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {},
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "description": "Advanced Playwright QA framework with ML-powered failure triage",
   "type": "commonjs",
+  "scripts": {
+    "test": "node scripts/run.js",
+    "test:headed": "node scripts/run.js --headed",
+    "test:smoke": "node scripts/run.js --grep @smoke",
+    "test:live": "node scripts/run.js --live",
+    "demo:failure": "node scripts/run.js --failure --headed",
+    "report": "node scripts/report.js",
+    "report:failure": "node scripts/report.js --failure",
+    "test:ai": "node --test ai/model.test.js",
+    "test:fixture": "node --test fixtures/server.test.js"
+  },
+  "license": "ISC",
   "devDependencies": {
     "@playwright/test": "^1.59.1",
     "@types/node": "^25.5.2"

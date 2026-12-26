@@ -1,0 +1,33 @@
+PROJECT2 ADVANCED — CIP MENTOR DEMO
+
+STEP 1: Extract the ZIP and open Project2-Advanced in VS Code.
+STEP 2: Terminal > New Terminal. Run one command at a time:
+    npm ci
+    npx playwright install chromium
+    npm run test:headed
+
+STEP 3: Open normal report:
+    npm run report
+Stop the report server with Ctrl+C when you finish viewing it.
+STEP 4: Open failure demonstration:
+    npm run demo:failure
+This single deliberately failing test is expected. Normal suite stays intact.
+    npm run report:failure
+Click the failed test to see screenshot/video/trace.
+STEP 5: Open failure-ai-report/index.html with Chrome from File Explorer.
+The AI model classifies the failure and recommends an investigation.
+
+WHAT TO SAY:
+"I upgraded my earlier three-test Playwright project into a reusable automation
+framework covering 13 scenarios, including positive, negative, edge, session
+and HTTP checks. I used Page Object Model, data-driven tests, HTML reporting
+and automated failure evidence. I integrated a local machine-learning classifier
+that analyzes test errors and suggests likely causes and next debugging steps.
+The controlled local fixture makes the demo independent of external site
+availability, and I can also run against the original public website.
+GitHub Actions is configured to execute the updated regression suite once I
+push the verified changes."
+
+IMPORTANT: The AI model is a small supervised ML classifier, not ChatGPT or
+a generative AI. Its predictions are suggestions, not confirmed root causes.
+The updated GitHub workflow has not been pushed or run from this ZIP.
