@@ -6,7 +6,7 @@ Built on the original Project2 (login, dynamic controls, checkboxes). This upgra
 
 ## Quick start (Windows / VS Code)
 
-Extract the ZIP to a new folder and open **Project2-Advanced** in VS Code. Use Node.js 20+ (22 recommended). In Terminal > New Terminal:
+Clone this GitHub repository and open the cloned folder in VS Code. Use Node.js 20+ (22 recommended). In Terminal > New Terminal:
 
 ```powershell
 npm ci
@@ -83,11 +83,13 @@ Open `failure-ai-report/index.html` in File Explorer to see AI category, matched
 3. Open the HTML report using `npm run report`; press Ctrl+C in that report terminal before issuing another command.
 4. Run `npm run demo:failure`. Show the failure screenshot, video and trace with `npm run report:failure`.
 5. Open `failure-ai-report/index.html`; explain the AI classification and recommendation.
-6. Show the workflow file and explain GitHub Actions. The updated code must be tested and pushed by the owner before the new workflow can execute on GitHub.
+6. Show the workflow file and explain GitHub Actions. The updated GitHub Actions workflow has successfully passed.
 
-## Optional GitHub update
+## GitHub and CI/CD
 
-This ZIP is a clean, standalone upgrade, not a Git repository. Your existing GitHub account/repository is unchanged. Back up Project2. Only after the upgrade works, merge the new files into your existing cloned repository, preserving the .git directory and removing the obsolete original spec and duplicate config-export file from the test folder. Review `git status` and `git diff`; commit only intended files. Do not upload node_modules or generated reports.
+The advanced framework is published in the original GitHub repository, preserving its August 2026 commit history.
+
+GitHub Actions successfully passed on December 27, 2026, after resolving the Ubuntu runner compatibility issue.
 
 ## Validation of this delivered version
 
@@ -95,7 +97,7 @@ Verified in the build environment using a locally available alternate Chromium e
 - 13/13 controlled regression scenarios passed (5.9 seconds, headless).
 - All six illustrative ML checks and the fixture contract check passed.
 - The isolated intentional failure returned one expected failure, captured screenshot, video and trace, and was classified as Assertion mismatch.
-- The original remote Herokuapp run and the upgraded GitHub Actions run have not been verified. The user must run those separately if needed.
+- GitHub Actions passed successfully on Ubuntu 24.04. The original remote Herokuapp execution has not been verified.
 
 ## Project Evolution
 
